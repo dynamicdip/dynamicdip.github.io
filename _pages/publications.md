@@ -89,9 +89,9 @@ Vairam, A., Bhavna, Km., Uddin, L., Misic, B., & **Roy, D.†** (2026) doi: http
 
 [69] **Local homeostasis preserves global neural dynamics, compensating for structural loss during human lifespan aging.** Saha, S., Chakraborty, P., Naskar, A., **Roy, D.†**, & Banerjee, A. (2025). *Nature Communications Biology*, 8(1), 1251.
 
-[68] **Prestimulus periodic and aperiodic neural activity shapes McGurk perception.** Singh, V. A. V., Kumar, V. G., Banerjee, A., & **Roy, D.** (2025). [DOI](https://doi.org/10.1101/2022.01.20.477172) (Accepted in *eNeuro*)
+[68] **Prestimulus periodic and aperiodic neural activity shapes McGurk perception.** Singh, V. A. V., Kumar, V. G., Banerjee, A., & **Roy, D.** (2025). [DOI](https://doi.org/10.1101/2022.01.20.477172) *eneuro 12, no. 10 (2025): ENEURO-0431.*
 
-[67] **Neural signatures of prioritization and facilitation in retrieving repeated items in Visual Working Memory.** Narvaria, A. S., Banerjee, A., & **Roy, D.** *Frontiers in Human Neuroscience, 19, 1642615.*, 2025) 
+[67] **Neural signatures of prioritization and facilitation in retrieving repeated items in Visual Working Memory.** Narvaria, A. S., Banerjee, A., & **Roy, D.** (2025) *Frontiers in Human Neuroscience, 19, 1642615.* 
 
 [66] **A Lightweight, End-to-End Explainable, and Generalized attention-based Graph Neural Network model trained on high-order spatiotemporal organization of dynamic functional connectivity to classify Autistics from Neurotypicals.** Bhavna, K., Ghosh, N., Banerjee, R., & **Roy, D.** [DOI](https://doi.org/10.1101/2024.07.17.24310610) (Accepted in *Network Neuroscience*, MIT Press, 2025)
 
