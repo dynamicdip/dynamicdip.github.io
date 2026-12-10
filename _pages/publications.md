@@ -71,7 +71,7 @@ banner_image: /images/fmri-networks-banner.png
 [78] **Distinct transcriptomic and hierarchical organization associated with brain hyperconnectivity and hypoconnectivity in autism spectrum disorder** 
 Vairam, A., Bhavna, Km., Uddin, L., Misic, B., & **Roy, D.†** (2026) doi: https://doi.org/10.64898/2026.07.31.742105. (Revision stage) 
 
-[77] **A generalized scaling law reveals synchrony-driven reorganization of brain dynamics across the human lifespan.** Saha, S., Hens, C., Chakraborty, P., Kapitaniak, T., Banerjee, A., Deco, G., Dana, S.K., & **Roy, D.†** (2026). *PlosCompBio* (In press).
+[77] **A generalized scaling law reveals synchrony-driven reorganization of brain dynamics across the human lifespan.** Saha, S., Hens, C., Chakraborty, P., Kapitaniak, T., Banerjee, A., Deco, G., Dana, S.K., & **Roy, D.†** (2026). *PLOS Computational Biology 22, no. 10 (2026): e1014821.* 
 
 [76] **Periventricular White Matter Hyperintensities Collapse Default Mode-Dorsal Attention Network Segregation and Reshape Brain Functional Dynamics During Cognitive Aging** Gupta, N., **Roy, D.**, Tiwari, V.(2026) (under review).
 
