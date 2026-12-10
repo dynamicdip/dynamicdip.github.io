@@ -79,7 +79,7 @@ Vairam, A., Bhavna, Km., Uddin, L., Misic, B., & **Roy, D.†** (2026) doi: http
 
 [74] **Aging increases orbitofrontal neural volatility during affective inference.** Majumdar, G., Yazin, F., Banerjee, A., & **Roy, D.†** (2026). *Cerebral Cortex*, 36(4), bhag053.
 
-[73] **Competition in the brain: a conserved principle with lifespan consequences.** **Roy, D.†**, & Banerjee, A. (2026). *Nature Communications Biology*.
+[73] **Competition in the brain: a conserved principle with lifespan consequences.** **Roy, D.†**, & Banerjee, A. (2026). *Communications Biology 9, no. 1 (2026): 1138.*
 
 [72] **When the inner clock fades: Interoceptive decline and consolidation of phase resetting in cortical rhythms by cardiac events underlie healthy lifespan ageing.** Saluja, K., **Roy, D.**, & Banerjee, A. (2026). *bioRxiv*. [DOI](https://doi.org/10.1162/IMAG.a.1319) (Accepted in *Imaging Neuroscience*)
 
