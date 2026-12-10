@@ -81,7 +81,7 @@ Vairam, A., Bhavna, Km., Uddin, L., Misic, B., & **Roy, D.†** (2026) doi: http
 
 [73] **Competition in the brain: a conserved principle with lifespan consequences.** **Roy, D.†**, & Banerjee, A. (2026). *Communications Biology 9, no. 1 (2026): 1138.*
 
-[72] **When the inner clock fades: Interoceptive decline and consolidation of phase resetting in cortical rhythms by cardiac events underlie healthy lifespan ageing.** Saluja, K., **Roy, D.**, & Banerjee, A. (2026). *bioRxiv*. [DOI](https://doi.org/10.1162/IMAG.a.1319) (Accepted in *Imaging Neuroscience*)
+[72] **When the inner clock fades: Interoceptive decline and consolidation of phase resetting in cortical rhythms by cardiac events underlie healthy lifespan ageing.** Saluja, K., **Roy, D.**, & Banerjee, A. (2026). *bioRxiv*. [DOI](https://doi.org/10.1162/IMAG.a.1319) *maging Neuroscience*
 
 [71] **Differential role of beta band activity in a dual-task working memory paradigm under internally vs. externally directed cognition.** Yadav, A., Banerjee, A., & **Roy, D.†** (2026). *Frontiers in Human Neuroscience*, 20, 1791453.
 
