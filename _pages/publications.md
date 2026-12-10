@@ -63,6 +63,9 @@ banner_image: /images/fmri-networks-banner.png
 
 †: Corresponding author &nbsp;&nbsp; \*\*: Reviews/Opinion/Perspective/Commentary &nbsp;&nbsp; #: Joint authorship
 
+[80] **White-matter diffusivity changes across the Alzheimer's disease spectrum depend little on connection length**  Ethiraj, S., Dhara, S., Chakraborty, P., Banerjee, A. & **Roy, D.†** (2026). https://www.biorxiv.org/content/10.64898/2026.12.03.771126v1
+(Under review)
+
 [79] **Modulation of the speed of Intrinsic Alpha Frequency (IAF) with tACS modulates variability of illusory speech perception**  Deb, S.*, Bhunia, D.*, Singh, V., Muralidharan, V. & **Roy, D.†** (2026). (*Co-first author) https://www.biorxiv.org/content/10.64898/2026.10.07.756537v1  (Under review)
 
 [78] **Distinct transcriptomic and hierarchical organization associated with brain hyperconnectivity and hypoconnectivity in autism spectrum disorder** 
