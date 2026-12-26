@@ -42,4 +42,21 @@ p {
 }
 @import "custom";
 @import "dropdown";
-
+/* Compact hero banner on all pages */
+.page-hero-banner {
+  height: clamp(190px, 22vw, 270px);   /* adjust: smaller = slimmer banner */
+}
+.page-hero-banner img {
+  height: 100%;
+  object-fit: cover;                   /* crop the image instead of stretching it */
+  object-position: center;
+}
+.page-hero-banner .hero-overlay {
+  padding-top: 60px;                   /* keeps the title clear of the nav bar */
+  box-sizing: border-box;
+}
+.page-hero-banner .hero-title {
+  font-size: clamp(22px, 3vw, 38px);   /* was a fixed 56px */
+  line-height: 1.2;
+  padding: 0 1rem;
+}
