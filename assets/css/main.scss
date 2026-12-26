@@ -67,3 +67,53 @@ p {
 .page-hero-banner img[src*="cbdl-people"] {
   object-position: center 38%;
 }
+
+/* ===== Mobile fixes ===== */
+
+/* Safety net: never allow sideways scrolling */
+html, body { overflow-x: hidden; }
+
+@media (max-width: 1023px) {
+  /* Banner: fit the screen, sit below the profile bar, smaller title */
+  .page-hero-banner {
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    margin-top: 0 !important;
+    height: clamp(150px, 45vw, 230px) !important;
+  }
+  .page-hero-banner .hero-overlay { padding-top: 0 !important; }
+  .page-hero-banner .hero-title   { font-size: clamp(17px, 5vw, 26px) !important; }
+
+  /* Justified text leaves big gaps on narrow screens */
+  p, .page__content p { text-align: left !important; }
+
+  .page__content img { max-width: 100%; height: auto; }
+}
+
+/* Research page cards: columns were forced to be at least 440px wide */
+.pub-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(440px, 100%), 1fr)) !important;
+}
+@media (max-width: 640px) {
+  .pub-grid { gap: 18px !important; }
+  .pub-card-body { padding: 18px !important; }
+}
+
+/* People page: photo above the text instead of side by side */
+@media (max-width: 640px) {
+  .people-content table:not([style*="width:100%"]),
+  .people-content table:not([style*="width:100%"]) tbody,
+  .people-content table:not([style*="width:100%"]) tr,
+  .people-content table:not([style*="width:100%"]) td {
+    display: block;
+    width: 100% !important;
+    box-sizing: border-box;
+  }
+  .people-content table:not([style*="width:100%"]) td { padding: 0 0 12px 0 !important; }
+  .people-content table:not([style*="width:100%"]) img { width: 160px !important; height: 200px !important; }
+  /* Alumni and visitor tables: smaller text, scroll if needed */
+  .people-content table[style*="width:100%"] { display: block; overflow-x: auto; }
+  .people-content table[style*="width:100%"] th,
+  .people-content table[style*="width:100%"] td { font-size: 14px !important; padding: 6px 8px !important; }
+}
