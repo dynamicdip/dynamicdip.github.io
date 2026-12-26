@@ -60,3 +60,10 @@ p {
   line-height: 1.2;
   padding: 0 1rem;
 }
+/* People page: taller banner, photo anchored near the top so heads stay visible */
+.page-hero-banner:has(img[src*="cbdl-people"]) {
+  height: clamp(240px, 26vw, 340px);
+}
+.page-hero-banner img[src*="cbdl-people"] {
+  object-position: center 12%;
+}
