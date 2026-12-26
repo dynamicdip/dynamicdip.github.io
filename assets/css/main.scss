@@ -60,10 +60,10 @@ p {
   line-height: 1.2;
   padding: 0 1rem;
 }
-/* People page: taller banner, photo anchored near the top so heads stay visible */
+/* People page: edge-to-edge banner (script in people.md), tall enough to show everyone */
 .page-hero-banner:has(img[src*="cbdl-people"]) {
-  height: clamp(240px, 26vw, 340px);
+  height: clamp(300px, 34vw, 440px);
 }
 .page-hero-banner img[src*="cbdl-people"] {
-  object-position: center 12%;
+  object-position: center 38%;
 }
