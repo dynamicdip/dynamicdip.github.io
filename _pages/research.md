@@ -12,7 +12,20 @@ classes: wide
     <h1 class="hero-title">Research Areas</h1>
   </div>
 </div>
-
+<script>
+(function () {
+  var b = document.getElementById('cbdl-hero-banner');
+  function fit() {
+    b.style.marginLeft = '0px'; b.style.marginRight = '0px'; b.style.width = 'auto';
+    var left = b.getBoundingClientRect().left;
+    b.style.marginLeft = (-left) + 'px';
+    b.style.width = document.documentElement.clientWidth + 'px';
+  }
+  fit();
+  window.addEventListener('resize', fit);
+  window.addEventListener('load', fit);
+})();
+</script>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
