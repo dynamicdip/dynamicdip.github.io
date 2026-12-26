@@ -12,9 +12,40 @@ banner_image: /images/7875056c-830b-4a5b-ac60-b11216b7f5e7.jpeg
     <h1 class="hero-title">People</h1>
   </div>
 </div>
+<script>
+(function () {
+  var banner = document.getElementById('cbdl-hero-banner');
+  if (!banner) return;
+  var img = banner.querySelector('img');
+  function layout() {
+    var sidebar = document.querySelector('.sidebar');
+    banner.style.marginLeft = '0px';
+    banner.style.width = 'auto';
+    var left = banner.getBoundingClientRect().left;
+    banner.style.marginLeft = (-left) + 'px';
+    banner.style.width = document.documentElement.clientWidth + 'px';
+    if (sidebar) {
+      sidebar.style.marginTop = '0px';
+      if (window.getComputedStyle(sidebar).float !== 'none') {
+        var gap = banner.getBoundingClientRect().bottom - sidebar.getBoundingClientRect().top + 20;
+        sidebar.style.marginTop = Math.max(0, gap) + 'px';
+      }
+    }
+  }
+  layout();
+  window.addEventListener('resize', layout);
+  window.addEventListener('load', layout);
+  if (img && !img.complete) img.addEventListener('load', layout);
+})();
+</script>
 
 <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
+/* People banner: edge to edge, tall enough to show everyone */
+.page-hero-banner { height: clamp(300px, 34vw, 440px) !important; }
+.page-hero-banner img { height: 100%; object-fit: cover; object-position: center 38%; }
+.page-hero-banner .hero-overlay { padding-top: 68px; box-sizing: border-box; }
+.page-hero-banner .hero-title { font-size: clamp(22px, 3vw, 38px); }
 .people-content, .people-content * {
   font-family: 'Comfortaa', sans-serif !important;
 }
